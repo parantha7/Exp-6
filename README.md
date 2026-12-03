@@ -56,4 +56,4 @@ vi)Sequence Diagram
 
 
 # RESULT:
-Thus the "ATM & BANKING SYSTEM" project created,executed & the output was verified.
+Thus the Student Online Exam Registration System project was executed and the output was verified.
